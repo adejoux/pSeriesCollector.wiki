@@ -128,3 +128,57 @@ flush privileges;
 ````
 
 If you have any problems please open issue to the pSeriesCollector team
+
+
+#  WebUI Navigation Features
+
+## WebUI access.
+
+### Login
+
+Open the url http://your_pseriescollector_agent_host:8090/ 
+
+![login](https://github.com/adejoux/pSeriesCollector/blob/gh-pages/images/webUI/Login/Login_RELLENO.JPG)
+
+You will be prompted to insert valid credentials.
+
+Once logged you will see the main Runtime view with a list of devices and it's state.
+
+
+_pseriescollector has not yet support for different users with customized Access control , right now It has only one administrative user that can be customized into the [database] config.toml section with full access to all devices, configurations, runtime , console_
+
+### Available components
+
+Component | Description
+----------|------------
+[Influx Servers](https://github.com/adejoux/pSeriesCollector/wiki/Component:-InfluxDB-Servers) | Add/edit/view InfluxDB servers to store data
+[HMC Servers](https://github.com/adejoux/pSeriesCollector/wiki/Component:-OID-Conditions) | Add/edit/view OID queries with some conditions to be applied on Metrics and Filters
+[Devices](https://github.com/adejoux/pSeriesCollector/wiki/Component:-SNMP-Metrics) | Add/edit/view Metrics you want to collect
+
+#### View
+
+All components are listed with a table. The list view allows the user to add/modify/view/remove items stored on database.
+
+- ![Edit Button](https://github.com/adejoux/pSeriesCollector/blob/gh-pages/images/webUI/Tables/edit_button.JPG) Edit Item: enters on modify view allowing to modify components parameters
+- ![Export Button](https://github.com/adejoux/pSeriesCollector/blob/gh-pages/images/webUI/Tables/export_button.JPG) Export Item: Allows the user export selected item.
+- ![View Button](https://github.com/adejoux/pSeriesCollector/blob/gh-pages/images/webUI/Tables/view_button.JPG) View Item: Allows the user to see all parameters of selected item
+- ![New Button](https://github.com/adejoux/pSeriesCollector/blob/gh-pages/images/webUI/Tables/new_button.JPG) New Item: Allows the user enter into parameters form to create a new component
+- ![Filter Input](https://github.com/adejoux/pSeriesCollector/blob/gh-pages/images/webUI/Tables/filter_input_button.JPG) Filter: Allows the user filter all columns. _Note_: it accepts regex expressions
+- ![Remove Item](https://github.com/adejoux/pSeriesCollector/blob/gh-pages/images/webUI/Tables/remove_button.JPG) Remove Item: Allows the user  to remove selected item. When it is clicked it will show to the user elements that would be affected if the item is removed.
+- ![Enable Edit](https://github.com/adejoux/pSeriesCollector/blob/gh-pages/images/webUI/Tables/enable_edit_button.jpg) Enable Edit: Allows the user to select different items and remove or change properties of them.
+- ![Items per page](https://github.com/adejoux/pSeriesCollector/blob/gh-pages/images/webUI/Tables/items_per_page_button.JPG) Items per page: select the maximum items shown at same page
+
+
+### Runtime component
+
+Component | Description
+----------|------------
+[Runtime](https://github.com/adejoux/pSeriesCollector/wiki/Runtime) | View what the agent is collecting and change options on runtime
+
+### Data Management component
+
+Component | Description
+----------|------------
+[Import](https://github.com/adejoux/pSeriesCollector/wiki/Import)| Allows the user import data from file
+[Export](https://github.com/adejoux/pSeriesCollector/wiki/Export)| Allows the user export data from different components
+
