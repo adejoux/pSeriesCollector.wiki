@@ -152,8 +152,8 @@ _pseriescollector has not yet support for different users with customized Access
 Component | Description
 ----------|------------
 [Influx Servers](https://github.com/adejoux/pSeriesCollector/wiki/Component:-InfluxDB-Servers) | Add/edit/view InfluxDB servers to store data
-[HMC Servers](https://github.com/adejoux/pSeriesCollector/wiki/Component:-OID-Conditions) | Add/edit/view OID queries with some conditions to be applied on Metrics and Filters
-[Devices](https://github.com/adejoux/pSeriesCollector/wiki/Component:-SNMP-Metrics) | Add/edit/view Metrics you want to collect
+[HMC Servers](https://github.com/adejoux/pSeriesCollector/wiki/Component:-HMC-Servers) | Add/edit/view HMC servers t be queried
+[Devices](https://github.com/adejoux/pSeriesCollector/wiki/Component:-Devices) | Add/edit/view Devices  you want to collect from
 
 #### View
 
